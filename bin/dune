@@ -1,0 +1,4 @@
+(executable
+ (public_name Prolog)
+ (name main)
+ (libraries ParsingLib PrologEngine))

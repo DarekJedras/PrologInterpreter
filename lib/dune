@@ -1,0 +1,13 @@
+(library
+ (name ParsingLib)
+ (modules ast lexer parser)
+ (libraries menhirLib))
+
+(library
+ (name PrologEngine)
+ (modules app monad)
+ (libraries ParsingLib))
+
+(menhir
+ (modules parser))
+(ocamllex lexer)

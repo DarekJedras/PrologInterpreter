@@ -1,0 +1,2 @@
+silnia(0, 1).
+silnia(N, X) :- N > 0, M is N - 1, silnia(M, Y), X is Y * N.

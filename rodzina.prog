@@ -1,0 +1,17 @@
+rodzic(jan, maria).
+rodzic(jan, blazej).
+rodzic(mariola, maria).
+rodzic(mariola, blazej).
+rodzic(blazej, piotr).
+rodzic(blazej, cecyl).
+
+mezczyzna(jan).
+mezczyzna(blazej).
+mezczyzna(piotr).
+mezczyzna(cecyl).
+
+kobieta(mariola).
+kobieta(maria).
+
+dziadek(X, Y) :- mezczyzna(X), rodzic(X, Z), rodzic(Z, Y). 
+babcia(X, Y) :- kobieta(X), rodzic(X, Z), rodzic(Z, Y).
